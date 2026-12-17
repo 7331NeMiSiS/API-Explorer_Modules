@@ -1,5 +1,5 @@
 {
-  "registry_version": "123",
+  "registry_version": "124",
   "modules": [
     {
       "id": "vsp-one-block",
@@ -25,7 +25,7 @@
         }
       ],
       "default_port": 8001,
-      "latest_version": "1.45.8",
+      "latest_version": "1.45.9",
       "release_url": "https://github.com/7331NeMiSiS/API-Explorer_VSPOneBlock-API/releases"
     },
     {
