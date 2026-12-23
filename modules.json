@@ -1,5 +1,5 @@
 {
-  "registry_version": "135",
+  "registry_version": "136",
   "modules": [
     {
       "id": "vsp-one-block",
@@ -51,7 +51,7 @@
         }
       ],
       "default_port": 8010,
-      "latest_version": "1.2.2",
+      "latest_version": "1.2.3",
       "release_url": "https://github.com/7331NeMiSiS/API-Explorer_Brocade.git"
     },
     {
@@ -314,7 +314,7 @@
         }
       ],
       "default_port": 8025,
-      "latest_version": "0.8.3",
+      "latest_version": "0.8.4",
       "release_url": "https://github.com/7331NeMiSiS/API-Explorer_Raidcom"
     },
     {
