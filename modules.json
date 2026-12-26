@@ -1,5 +1,5 @@
 {
-  "registry_version": "160",
+  "registry_version": "161",
   "modules": [
     {
       "id": "vsp-one-block",
@@ -314,7 +314,7 @@
         }
       ],
       "default_port": 8025,
-      "latest_version": "0.12.5",
+      "latest_version": "0.12.6",
       "release_url": "https://github.com/7331NeMiSiS/API-Explorer_Raidcom"
     },
     {
