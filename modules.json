@@ -1,5 +1,5 @@
 {
-  "registry_version": "190",
+  "registry_version": "191",
   "modules": [
     {
       "id": "vsp-one-block",
@@ -371,6 +371,32 @@
       "default_port": 8028,
       "latest_version": "0.2.5",
       "release_url": "https://github.com/7331NeMiSiS/API-Explorer_Commvault.git"
+    },
+    {
+      "id": "kaname-ai",
+      "name": "Kaname AI",
+      "description": "Ask Claude about your storage, on your own Anthropic key. Names stay on this site.",
+      "repo": "7331NeMiSiS/API-Explorer_AI-Agent",
+      "category": "Kaname",
+      "vendor": "Kaname",
+      "icon": "fa-solid fa-comments",
+      "color": "#1E293B",
+      "tags": [
+        "ai",
+        "claude",
+        "troubleshooting"
+      ],
+      "env_vars": [
+        {
+          "key": "KANAME_AI_URL",
+          "description": "URL of the Kaname AI service",
+          "default": "http://localhost:8023"
+        }
+      ],
+      "default_port": 8023,
+      "latest_version": "0.2.0",
+      "release_url": "https://github.com/7331NeMiSiS/API-Explorer_AI-Agent",
+      "coming_soon": true
     }
   ]
 }
