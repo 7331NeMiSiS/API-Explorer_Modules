@@ -1,5 +1,5 @@
 {
-  "registry_version": "197",
+  "registry_version": "198",
   "modules": [
     {
       "id": "vsp-one-block",
@@ -375,7 +375,7 @@
     {
       "id": "kaname-ai",
       "name": "Kaname AI",
-      "description": "Ask Claude about your storage, on your own Anthropic key. Names stay on this site.",
+      "description": "Ask about your storage, with Claude on your own key or an AI of your own. Names stay on this site.",
       "repo": "7331NeMiSiS/API-Explorer_AI-Agent",
       "category": "Kaname",
       "vendor": "Kaname",
@@ -394,7 +394,7 @@
         }
       ],
       "default_port": 8023,
-      "latest_version": "0.7.0",
+      "latest_version": "0.8.0",
       "release_url": "https://github.com/7331NeMiSiS/API-Explorer_AI-Agent",
       "coming_soon": true
     }
