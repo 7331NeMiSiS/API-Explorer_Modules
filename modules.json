@@ -1,5 +1,5 @@
 {
-  "registry_version": "191",
+  "registry_version": "192",
   "modules": [
     {
       "id": "vsp-one-block",
@@ -394,7 +394,7 @@
         }
       ],
       "default_port": 8023,
-      "latest_version": "0.2.0",
+      "latest_version": "0.2.1",
       "release_url": "https://github.com/7331NeMiSiS/API-Explorer_AI-Agent",
       "coming_soon": true
     }
